@@ -1,4 +1,4 @@
-* Milestone 1 <-> Version 0.0.1
+* Milestone 1
 a simple battle is executed
 ** logic
 *** include memory
