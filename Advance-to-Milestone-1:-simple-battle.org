@@ -1,0 +1,18 @@
+* Milestone 1 <-> Version 0.0.1
+a simple battle is executed
+** logic
+*** include memory
+what is to be remembered by a =Warrior=?
+- define data type
+- save it in a =NestedMap=
+*** intelligence
+the user provides a function =ai :: WarriorName -> Environment -> Action=. Provide a function that turns all =ai= of all tribes into a =NestedMap=.
+*** actions
+source out action in a module, that only exports defined constructors.
+*** warriors
+source out warrior in a module, that only exports defined constructors.
+*** effects
+effects change warrior =Agent=s attributes. 
+- define it to be a function from =Agent= to =Agent=.
+- save lists of them into a =NestedMap=
+** drawing
