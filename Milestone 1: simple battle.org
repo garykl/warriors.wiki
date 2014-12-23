@@ -1,14 +1,13 @@
-* Milestone 1
 a simple battle is executed
-** logic
-*** intelligence
+* logic
+** intelligence
 the user provides a function =ai :: WarriorName -> Environment -> Action=. Provide a function that turns all =ai= of all tribes into a =NestedMap=.
-*** actions
+** actions
 source out action in a module, that only exports defined constructors.
-*** warriors
+** warriors
 source out warrior in a module, that only exports defined constructors.
-*** effects
+** effects
 effects change warrior =Agent=s attributes. 
 - define it to be a function from =Agent= to =Agent=.
 - save lists of them into a =NestedMap=
-** drawing
+* drawing
