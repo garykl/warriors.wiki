@@ -1,13 +1,13 @@
 a simple battle is executed
 * logic
 ** intelligence
-the user provides a function =ai :: WarriorName -> Environment -> Action=. Provide a function that turns all =ai= of all tribes into a =NestedMap=.
+If the user provides a function =ai :: Environment -> Action= for each warrior she wants to provide, then the program will be executable, and a virtual fight is performed.
+=DONE=
 ** actions
 source out action in a module, that only exports defined constructors.
-** warriors
-source out warrior in a module, that only exports defined constructors.
 ** effects
 effects change warrior =Agent=s attributes. 
 - define it to be a function from =Agent= to =Agent=.
 - save lists of them into a =NestedMap=
+=DONE=
 * drawing
