@@ -2,12 +2,13 @@ a simple battle is executed
 * logic
 ** intelligence
 If the user provides a function =ai :: Environment -> Action= for each warrior she wants to provide, then the program will be executable, and a virtual fight is performed.
-=DONE=
+/DONE/
 ** actions
 source out action in a module, that only exports defined constructors.
+/Done/
 ** effects
 effects change warrior =Agent=s attributes. 
 - define it to be a function from =Agent= to =Agent=.
 - save lists of them into a =NestedMap=
-=DONE=
+/DONE/
 * drawing
